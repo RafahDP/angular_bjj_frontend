@@ -1,12 +1,13 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
-export class App {
-  protected readonly title = signal('angular_bjj_frontend');
+export class App{
+  athletes = [
+    {name:'Rafah de Paula Fernandes da Cruz', belt:'Azul finalmente kkkk', weight:'91.800'},
+    {name:'renanzinho do grau', belt:'preta', weight:'92.100' }
+  ];
 }
