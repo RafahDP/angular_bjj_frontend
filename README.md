@@ -1,59 +1,45 @@
-# AngularBjjFrontend
+# BJJ Tournament — Front-end
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.33.
+Front-end em Angular do **BJJ Tournament**, sistema de gerenciamento de campeonatos de jiu-jítsu. A interface lista atletas, categorias e chaves consumindo a [bjj_api](https://github.com/RafahDP/bjj_api), uma API REST em Java/Spring Boot construída por mim.
 
-## Development server
+## Status do projeto
 
-To start a local development server, run:
+🚧 **Em desenvolvimento** — iniciado em 15/12/2026 como projeto de estudo de Angular.
+
+O que já funciona:
+
+- Ambiente configurado com Angular CLI e Tailwind CSS
+- Tela inicial com listagem de atletas usando `@for` e binding (`{{ }}`)
+- Dados ainda fixos no código (mock), para validar componente e template
+
+Próximos passos:
+
+- [ ] Consumir o `GET /athletes` da bjj_api via HttpClient
+- [ ] Formulário de cadastro de atleta (`POST /athletes`)
+- [ ] Telas de categorias e chaves
+- [ ] Componentização (separar lista de atletas em componente próprio)
+
+## Tecnologias
+
+- Angular 21
+- TypeScript
+- Tailwind CSS
+- Node.js 24
+
+Backend: Java 21 + Spring Boot + MySQL, containerizado com Docker — ver [bjj_api](https://github.com/RafahDP/bjj_api).
+
+## Como rodar
+
+Pré-requisitos: Node.js instalado.
 
 ```bash
+npm install -g @angular/cli
+npm install
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Depois abra `http://localhost:4200/` no navegador. O servidor recarrega automaticamente a cada alteração nos arquivos.
 
-## Code scaffolding
+## Autor
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Rafah de Paula — [GitHub](https://github.com/RafahDP) · [LinkedIn](https://www.linkedin.com/in/profissional-rafah-de-paula)
