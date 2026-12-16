@@ -1,3 +1,15 @@
 /* You can add global styles to this file, and also import other style files */
 
 @import 'tailwindcss';
+
+@theme{
+    --color-bg: #0B1120;
+    --color-cards-bg: #151E31;
+    --color-adge-card: #24324A;
+    --color-highlight-blue: #3B82F6;
+    --color-button-blue: #2563EB;
+    --color-main-text: #F8FAFC;
+    --color-secondary-text: #94A3B8;
+    --color-header: #0F172A;
+    
+}

@@ -1,19 +1,26 @@
 <style>
-.newAthlete_button{
-  background-color: rgb(40, 40, 222);
-}
+  .newAthlete_button {
+    background-color: rgb(40, 40, 222);
+  }
 </style>
 
 
+<div class="min-h-screen bg-bg text-main-text">
+  <header class="h-[72px] bg-header border-b border-adge-card">
+    <div class="max-w-[1280px] mx-auto px-8 h-full flex items-center gap-3">
+      <div class=" w-1 h-6 bg-highlight-blue rounded-full"></div>
+      <h1 class="text-[22px] font-bold">BJJ Tournament</h1>
+    </div>
+  </header>
 
-<h1 class="text-3xl font-arial-bold">BJJ Tournament</h1>
-<ul>
-  @for(athlete of athletes; track athlete.name){
+
+  <ul>
+    @for(athlete of athletes; track athlete.name){
     <li>{{athlete.name}} - faixa {{athlete.belt}} - {{athlete.weight}}kg</li>
-  }
-</ul>
-<button class="newAthlete_button" (click)="newAthlete()">
-  
-adicionar atleta
+    }
+  </ul>
+  <button class="newAthlete_button" (click)="newAthlete()">
+    adicionar atleta
+  </button>
 
-</button>
+</div>
