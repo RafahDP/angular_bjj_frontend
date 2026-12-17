@@ -28,6 +28,10 @@ export class App {
       return;
     }
     this.athletes.push({name:this.newName, belt:this.newBelt,weight: this.newWeight, team:this.newTeam})
+    this.newName = '';
+    this.newBelt = 'branca';
+    this.newWeight = 0;
+    this.newTeam = 'Sem Equipe';
   }
 
 

@@ -16,7 +16,7 @@
 
   <ul>
     @for(athlete of athletes; track athlete.name){
-    <li>{{athlete.name}} - faixa {{athlete.belt}} - {{athlete.weight}}kg</li>
+    <li>{{athlete.name}} - faixa {{athlete.belt}} - {{athlete.weight}}kg - {{athlete.team}}</li>
     }
   </ul>
   <button class="newAthlete_button" (click)="newAthlete()">
@@ -36,12 +36,12 @@
 
   <input type="number" [(ngModel)]="newWeight">
 
-  <select [(ngModel)]="newBelt">
-    <option value="Sem Equipe"></option>
-    <option value="Infight Merck"></option>
-    <option value="Alliance"></option>
-    <option value="Gracie Barra"></option>
-    <option value="GfTeam"></option>
+  <select [(ngModel)]="newTeam">
+    <option value="Sem Equipe">Sem Equipe</option>
+    <option value="Infight Merck">Infight Merck</option>
+    <option value="Alliance">Alliance</option>
+    <option value="Gracie Barra">Gracie Barra</option>
+    <option value="GfTeam">GfTeam</option>
   </select>
 
 </div>
