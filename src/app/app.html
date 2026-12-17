@@ -23,4 +23,25 @@
     adicionar atleta
   </button>
 
+  <input [(ngModel)]= "newName">
+  <p>{{newName}}</p>
+
+  <select [(ngModel)]="newBelt">
+    <option value='branca'>Branca</option>
+    <option value='azul'>Azul</option>
+    <option value='roxa'>Roxa</option>
+    <option value='marrom'>Marrom</option>
+    <option value='preta'>Preta</option>
+  </select>
+
+  <input type="number" [(ngModel)]="newWeight">
+
+  <select [(ngModel)]="newBelt">
+    <option value="Sem Equipe"></option>
+    <option value="Infight Merck"></option>
+    <option value="Alliance"></option>
+    <option value="Gracie Barra"></option>
+    <option value="GfTeam"></option>
+  </select>
+
 </div>
