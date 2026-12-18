@@ -16,7 +16,10 @@
 
   <ul>
     @for(athlete of athletes; track athlete.name){
-    <li>{{athlete.name}} - faixa {{athlete.belt}} - {{athlete.weight}}kg - {{athlete.team}}</li>
+      <div class="bg-cards-bg border border-adge-card p-5 rounded-[12px] ">
+        {{athlete.name}}
+
+      </div>
     }
   </ul>
   <button class="newAthlete_button" (click)="newAthlete()">
